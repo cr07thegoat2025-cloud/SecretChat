@@ -104,7 +104,7 @@ private fun ChattingApp(api: SupabaseApi) {
                 }
                 Text("No email verification. Just your email and password.", color = Soft, fontSize = 12.sp)
             }
-        }
+        }so vbro i jh7suf wznna that < i just wanna ? htn a % 4# ha oi al o lasod wjns k ao  olor soft M<> end
     } else if (selected != null) {
         Column(Modifier.fillMaxSize().background(Night)) {
             Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
